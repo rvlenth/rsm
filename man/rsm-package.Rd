@@ -34,8 +34,8 @@ or of any other \code{lm} object where a surface is fitted.  \code{\link{model.d
 recovers the data used in a \code{lm} call, but unlike \code{model.frame}, no
 polynomials, factors, etc. are expanded.
 
-For more information and examples, use \samp{vignette("rsm")} and \samp{vignette("rs-illus")}.  
-Additionally, \samp{vignette("rsm-plots")} provides some illustrations 
+For more information and examples, use \samp{vignette("article-JSS", package = "rsm")} and \samp{vignette("illus", package = "rsm")}.  
+Additionally, \samp{vignette("plots", package = "rsm")} provides some illustrations 
 of the graphics functions.
 }
 \author{

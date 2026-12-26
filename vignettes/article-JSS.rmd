@@ -223,7 +223,7 @@ From the analysis of variance, it is clear that the second-order (`TWI` and `PQ`
 
 
 ## Displaying a response surface {#contour}
-While the canonical analysis gives us a handle on the behavior of a second-order response surface, an effective graph is a lot easier to present and explain.  To that end, `rsm` includes a function for making contour plots of a fitted response surface.  This function is not restricted to `rsm` results, however; it can be used for plotting any regression surface produced by `lm`.  For more detailed information, see the associated vignette \href{rsm-plots.pdf}{"Surface Plots in the **rsm** Package."}
+While the canonical analysis gives us a handle on the behavior of a second-order response surface, an effective graph is a lot easier to present and explain.  To that end, `rsm` includes a function for making contour plots of a fitted response surface.  This function is not restricted to `rsm` results, however; it can be used for plotting any regression surface produced by `lm`.  For more detailed information, see the associated vignette ["Surface Plots in the **rsm** Package."](plots.html)
 We provide the `lm` or `rsm` object, a formula for which predictors to use, and various optional parameters.  Consider the paper-helicopter example in the preceding section; there are four response-surface predictors, making six pairs of predictors.  If we want to visualize the behavior of the fitted surface around the stationary point, we can provide that location as the `at` argument:
 
 ```{r, fig=TRUE, fig.height=6, fig.width=8}

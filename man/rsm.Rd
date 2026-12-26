@@ -103,7 +103,7 @@ Setting a small \code{threshold} may move the stationary point much farther from
 
 When uncoded data are used, the canonical analysis and stationary point are not
 very meaningful and those results should probably be ignored.
-See \samp{vignette("rsm")} for more details.
+See \samp{vignette("article-JSS", package = "rsm")} for more details.
   
   The function \code{xs} returns just the stationary point.
 }

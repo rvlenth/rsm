@@ -100,7 +100,7 @@
   should be a list that defines one or both of the functions \code{pre.plot} and \code{post.plot}.  Both of these functions have one argument, the character 
   vector \code{labs} for that plot (see Value documentation).
   
-  Additional examples and discussion of these plotting functions is available via \code{vignette("rsm-plots")}.
+  Additional examples and discussion of these plotting functions is available via \code{vignette("plots", package = "rsm")}.
 }
 \value{
   A \code{list} containing information that is plotted.  
