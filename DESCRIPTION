@@ -16,7 +16,7 @@ Description: Provides functions to generate response-surface designs,
 URL: https://github.com/rvlenth/rsm,https://rvlenth.github.io/rsm/
 BugReports: https://github.com/rvlenth/rsm/issues
 Suggests: emmeans (> 1.3.5.1), vdg, conf.design, DoE.base, FrF2,
-    knitr, rmarkdown
+    knitr, rmarkdown, testthat
 Imports: estimability
 License: GPL(>=2)
 LazyLoad: yes
